@@ -194,6 +194,7 @@
         },
         "text_block_73": {
           "type": "text_block",
+          "disabled": true,
           "settings": {
             "enable_image": true,
             "image": "shopify://shop_images/Shop-By-09.png",
