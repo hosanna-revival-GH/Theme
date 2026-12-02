@@ -163,6 +163,60 @@
         "divider": false
       }
     },
+    "text_columns_Uekccm": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_76": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Winter-Collection-2026-Bible-Hosanna-Revival301.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "WINTER 2026 COLLECTION",
+            "text": "",
+            "button_label": "SHOP",
+            "button_link": "shopify://collections/winter-2026-collection"
+          }
+        },
+        "text_block_74": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Beautiful-Bibles-Spring-Collection-Hosanna-Revival1002.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "SPRING 2026 COLLECTION",
+            "text": "",
+            "button_label": "SHOP",
+            "button_link": "shopify://collections/spring-2026-collection"
+          }
+        },
+        "text_block_75": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Winter-Collection-Styled-Hosanna-Revival-585_2.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "WINTER 2025 COLLECTION",
+            "text": "",
+            "button_label": "SHOP",
+            "button_link": "shopify://collections/winter-2025-collection"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_76",
+        "text_block_74",
+        "text_block_75"
+      ],
+      "settings": {
+        "title": "SHOP BY COLLECTION",
+        "align_text": "center",
+        "divider": false
+      }
+    },
     "text_columns_WUTizE": {
       "type": "text-columns",
       "blocks": {
@@ -217,60 +271,6 @@
         "align_text": "center",
         "divider": false
       }
-    },
-    "text_columns_Uekccm": {
-      "type": "text-columns",
-      "blocks": {
-        "text_block_76": {
-          "type": "text_block",
-          "settings": {
-            "enable_image": true,
-            "image": "shopify://shop_images/Winter-Collection-2026-Bible-Hosanna-Revival301.jpg",
-            "image_mask": "square",
-            "image_width": 650,
-            "title": "WINTER 2026 COLLECTION",
-            "text": "",
-            "button_label": "SHOP",
-            "button_link": "shopify://collections/winter-2026-collection"
-          }
-        },
-        "text_block_74": {
-          "type": "text_block",
-          "settings": {
-            "enable_image": true,
-            "image": "shopify://shop_images/Beautiful-Bibles-Spring-Collection-Hosanna-Revival1002.jpg",
-            "image_mask": "square",
-            "image_width": 650,
-            "title": "SPRING 2026 COLLECTION",
-            "text": "",
-            "button_label": "SHOP",
-            "button_link": "shopify://collections/spring-2026-collection"
-          }
-        },
-        "text_block_75": {
-          "type": "text_block",
-          "settings": {
-            "enable_image": true,
-            "image": "shopify://shop_images/Winter-Collection-Styled-Hosanna-Revival-585_2.jpg",
-            "image_mask": "square",
-            "image_width": 650,
-            "title": "WINTER 2025 COLLECTION",
-            "text": "",
-            "button_label": "SHOP",
-            "button_link": "shopify://collections/winter-2025-collection"
-          }
-        }
-      },
-      "block_order": [
-        "text_block_76",
-        "text_block_74",
-        "text_block_75"
-      ],
-      "settings": {
-        "title": "SHOP BY COLLECTION",
-        "align_text": "center",
-        "divider": false
-      }
     }
   },
   "order": [
@@ -278,7 +278,7 @@
     "slideshow_MTGtr9",
     "text_columns_FAgR4w",
     "text_columns_HGPrG8",
-    "text_columns_WUTizE",
-    "text_columns_Uekccm"
+    "text_columns_Uekccm",
+    "text_columns_WUTizE"
   ]
 }
