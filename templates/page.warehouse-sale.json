@@ -113,13 +113,12 @@
     },
     "a2e2d0e5-7c56-49e1-b684-c10ae0393507": {
       "type": "text-and-image",
-      "disabled": true,
       "settings": {
-        "image": "shopify://shop_images/Post-Winter-Collection-Launch-01.png",
+        "image": "shopify://shop_images/BFCM_Begins_Homepage_Artboard_2_copy_48.png",
         "image_mask": "none",
         "image2_mask": "none",
-        "subtitle": "Warehouse Sale",
-        "title": "The Invitation",
+        "subtitle": "you are invited to",
+        "title": "the Warehouse Sale",
         "text": "<p><strong>When: </strong>Saturday, December 12th</p><p><strong>Time: </strong>9 am - 1 pm</p><p><strong>Where: </strong>Hosanna Revival Headquarters —<br/>4 Kovach Drive, Suite 430<br/>Cincinnati, OH 45215</p><p><strong>Who: </strong>Anyone! This event is open to all, whether you're local to Cincinnati or willing to road-trip—come one come all! <em>*Please Note: No cash, card only.</em></p>",
         "button_label": "",
         "button_link": "",
