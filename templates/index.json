@@ -25,8 +25,8 @@
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/BFCM_Begins_Homepage-03_1793c97b-e474-40c8-a932-d40e4f9bb78c.png",
-            "image_mobile": "shopify://shop_images/BFCM_Begins_Homepage-01_9a81815e-03e2-449a-9e9e-0c7475e9ebef.png",
+            "image": "shopify://shop_images/Post_Cyber_Week-02.png",
+            "image_mobile": "shopify://shop_images/Post_Cyber_Week_Artboard_2_copy_15_be49da1a-1897-48fa-a527-fe6f76d09b88.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -45,6 +45,75 @@
         "autoplay_speed": 5,
         "lazyload_images": false,
         "disable_animation": false
+      }
+    },
+    "promo_grid_EMhhYk": {
+      "type": "promo-grid",
+      "blocks": {
+        "image_CCyyzW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_11.png",
+            "link": "shopify://collections/best-sellers",
+            "width": "50"
+          }
+        },
+        "image_c4egAk": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_12.png",
+            "link": "shopify://collections/hosanna-revival-shop",
+            "width": "50"
+          }
+        },
+        "image_rfCbAU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_13.png",
+            "link": "",
+            "width": "50"
+          }
+        },
+        "image_ByXVa3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_14.png",
+            "link": "",
+            "width": "50"
+          }
+        },
+        "image_YUtEUN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_15.png",
+            "link": "",
+            "width": "50"
+          }
+        },
+        "image_BGCVtG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_16.png",
+            "link": "",
+            "width": "50"
+          }
+        }
+      },
+      "block_order": [
+        "image_CCyyzW",
+        "image_c4egAk",
+        "image_rfCbAU",
+        "image_ByXVa3",
+        "image_YUtEUN",
+        "image_BGCVtG"
+      ],
+      "name": "t:sections.promo-grid.presets.promotional_grid.name",
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false,
+        "lazyload_images": true
       }
     },
     "hero_video_rQfQcN": {
@@ -113,6 +182,7 @@
       "block_order": [
         "image_4AF4QK"
       ],
+      "disabled": true,
       "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
       "settings": {
         "section_height": "natural",
@@ -163,22 +233,6 @@
     "promo_grid_BftCNi": {
       "type": "promo-grid",
       "blocks": {
-        "image_wLbLxt": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/BFCM_Begins_Homepage-04_4dd62e35-f453-4723-b636-f4f3baa5529d.png",
-            "link": "shopify://collections/beautiful-bibles",
-            "width": "25"
-          }
-        },
-        "image_NWGAkF": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/BFCM_Begins_Homepage-05_af7edeb4-d359-40a9-b28c-32daebac4c59.png",
-            "link": "shopify://collections/notebooks",
-            "width": "25"
-          }
-        },
         "image_9fzeMq": {
           "type": "image",
           "settings": {
@@ -197,8 +251,6 @@
         }
       },
       "block_order": [
-        "image_wLbLxt",
-        "image_NWGAkF",
         "image_9fzeMq",
         "image_LnQkm9"
       ],
@@ -249,39 +301,6 @@
         "autoplay_speed": 5,
         "lazyload_images": true,
         "disable_animation": false
-      }
-    },
-    "promo_grid_EMhhYk": {
-      "type": "promo-grid",
-      "blocks": {
-        "image_CCyyzW": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/BFCM_Begins_Homepage-12.png",
-            "link": "shopify://collections/best-sellers",
-            "width": "50"
-          }
-        },
-        "image_c4egAk": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/BFCM_Begins_Homepage-13.png",
-            "link": "shopify://collections/hosanna-revival-shop",
-            "width": "50"
-          }
-        }
-      },
-      "block_order": [
-        "image_CCyyzW",
-        "image_c4egAk"
-      ],
-      "name": "t:sections.promo-grid.presets.promotional_grid.name",
-      "settings": {
-        "full_width": true,
-        "gutter_size": 0,
-        "space_above": false,
-        "space_below": false,
-        "lazyload_images": true
       }
     },
     "slideshow_X4MRpa": {
@@ -350,6 +369,7 @@
       "block_order": [
         "image_QVcitx"
       ],
+      "disabled": true,
       "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
       "settings": {
         "section_height": "natural",
@@ -607,6 +627,7 @@
       "block_order": [
         "image_b6EUJP"
       ],
+      "disabled": true,
       "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
       "settings": {
         "section_height": "natural",
@@ -687,13 +708,13 @@
   },
   "order": [
     "slideshow_gW9EVE",
+    "promo_grid_EMhhYk",
     "hero_video_rQfQcN",
     "17949330183f3339c8",
     "slideshow_rVxgdf",
     "1794932667ad25784a",
     "promo_grid_BftCNi",
     "slideshow_8GYyKV",
-    "promo_grid_EMhhYk",
     "slideshow_X4MRpa",
     "slideshow_JzgDYA",
     "featured_collection_AbN8iP",
