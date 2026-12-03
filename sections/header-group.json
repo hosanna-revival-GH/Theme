@@ -47,8 +47,8 @@
         "announcement_Tgqpzh": {
           "type": "announcement",
           "settings": {
-            "text": " The Black Friday Sale is Here",
-            "link_text": "30% off everything + Free Tote on orders over $125",
+            "text": "10% off sitewide",
+            "link_text": "for any last minute intentional gifts",
             "link": "shopify://collections/best-sellers"
           }
         },
