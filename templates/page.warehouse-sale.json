@@ -153,6 +153,28 @@
         "lazyload_images": true
       }
     },
+    "text_and_image_JXCTkK": {
+      "type": "text-and-image",
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "image": "shopify://shop_images/Untitled_Artwork_802.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Parking and Line",
+        "text": "<p>Our Warehouse is surrounded by parking! Feel free to park anywhere without \"No Parking\" signs. The line will form on the north side of the building and will continue inside!</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
     "rich_text_RApGKk1": {
       "type": "rich-text",
       "blocks": {
@@ -233,6 +255,7 @@
     "174073143101a27e76",
     "a2e2d0e5-7c56-49e1-b684-c10ae0393507",
     "cf50b4a4-9841-4e04-8175-ccfab05b1db5",
+    "text_and_image_JXCTkK",
     "rich_text_RApGKk1",
     "slideshow_E3KRD4"
   ]
