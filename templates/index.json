@@ -25,8 +25,8 @@
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/Post_Cyber_Week-02.png",
-            "image_mobile": "shopify://shop_images/Post_Cyber_Week_Artboard_2_copy_15_be49da1a-1897-48fa-a527-fe6f76d09b88.png",
+            "image": "shopify://shop_images/Post_Cyber_Week-02_de277074-b88c-43d2-a01f-047cf892718f.png",
+            "image_mobile": "shopify://shop_images/Post_Cyber_Week_Artboard_2_copy_15_77cdd8c0-1916-4a6e-a09d-591bd57ce3ef.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -88,7 +88,7 @@
         "image_CCyyzW": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_11_a314afad-673e-4e90-8c82-fffd6a0dab7c.png",
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_11_13bf4fe9-6dc9-4a79-80f2-25f2bcea8de0.png",
             "link": "shopify://pages/warehouse-sale",
             "width": "50"
           }
@@ -112,7 +112,7 @@
         "image_ByXVa3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_14_f8c7c826-bf7b-460b-afca-13122a81bc60.png",
+            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_14_61783274-cd4f-4ed9-9ab2-06f2f672acd7.png",
             "link": "shopify://collections/best-sellers",
             "width": "50"
           }
