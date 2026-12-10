@@ -62,13 +62,13 @@
       "type": "single-button",
       "name": "Custom Button",
       "settings": {
-        "button_text": "30% off sitewide",
+        "button_text": "10% off sitewide",
         "button_link": "https://hosannarevival.com",
         "button_size": "huge",
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7A1A25",
+        "link_color_background": "#7a1a25",
         "link_color_text": "#ffffff"
       }
     },
