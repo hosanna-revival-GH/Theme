@@ -25,8 +25,8 @@
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/Post_Cyber_Week-02_de277074-b88c-43d2-a01f-047cf892718f.png",
-            "image_mobile": "shopify://shop_images/Post_Cyber_Week_Artboard_2_copy_15_77cdd8c0-1916-4a6e-a09d-591bd57ce3ef.png",
+            "image": "shopify://shop_images/Post_warehouse_sale-02.png",
+            "image_mobile": "shopify://shop_images/Post_warehouse_sale_Artboard_2_copy_15.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -88,7 +88,7 @@
         "image_CCyyzW": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_11_13bf4fe9-6dc9-4a79-80f2-25f2bcea8de0.png",
+            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_20.png",
             "link": "shopify://pages/warehouse-sale",
             "width": "50"
           }
@@ -96,7 +96,7 @@
         "image_c4egAk": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_12_b3976407-2391-478f-9533-34f3bba21ed3.png",
+            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_21.png",
             "link": "shopify://collections/beautiful-bibles",
             "width": "50"
           }
@@ -104,7 +104,7 @@
         "image_rfCbAU": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_13_e87feafb-3534-45ae-abe9-21788ef1ec74.png",
+            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_24.png",
             "link": "shopify://collections/one-thing-i-ask",
             "width": "50"
           }
@@ -112,13 +112,14 @@
         "image_ByXVa3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_14_61783274-cd4f-4ed9-9ab2-06f2f672acd7.png",
+            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_25.png",
             "link": "shopify://collections/best-sellers",
             "width": "50"
           }
         },
         "image_YUtEUN": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_15.png",
             "link": "",
@@ -127,6 +128,7 @@
         },
         "image_BGCVtG": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_16_64470484-9796-474b-bbb6-d07623a8a485.png",
             "link": "shopify://collections/devotionals",
@@ -708,9 +710,9 @@
   },
   "order": [
     "slideshow_gW9EVE",
-    "1794932667ad25784a",
     "promo_grid_EMhhYk",
     "hero_video_rQfQcN",
+    "1794932667ad25784a",
     "17949330183f3339c8",
     "slideshow_rVxgdf",
     "promo_grid_BftCNi",

@@ -71,9 +71,9 @@
         "announcement_NXQKWa": {
           "type": "announcement",
           "settings": {
-            "text": "Join us for our annual Warehouse Sale",
-            "link_text": "December 12th in Cincinnati, Ohio",
-            "link": "shopify://pages/warehouse-sale"
+            "text": "Prepare for the new year",
+            "link_text": "Choose your 2027 planner",
+            "link": "shopify://collections/planners"
           }
         }
       },
