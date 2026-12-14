@@ -146,7 +146,7 @@
         "button_YqRcmP": {
           "type": "button",
           "settings": {
-            "link": "",
+            "link": "shopify://blogs/careers/business-operations-intern-summer-2027",
             "link_text": "More Info"
           }
         }
@@ -157,7 +157,6 @@
         "text_zrRnXp",
         "button_YqRcmP"
       ],
-      "disabled": true,
       "name": "t:sections.rich-text.presets.rich_text.name",
       "settings": {
         "align_text": "center",
