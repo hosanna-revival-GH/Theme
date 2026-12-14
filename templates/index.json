@@ -18,8 +18,8 @@
             "message": "Last day to order with Standard Shipping for Christmas delivery!",
             "font": "garamond_n4",
             "font_size": 18,
-            "text_color": "#F8F1EA",
-            "background_color": "#2D4834",
+            "text_color": "#f8f1ea",
+            "background_color": "#2d4834",
             "duration": 60,
             "gap": 92,
             "vertical_padding": 16,
@@ -31,6 +31,7 @@
       "block_order": [
         "ai_gen_block_ac729cd_bnyVpj"
       ],
+      "disabled": true,
       "settings": {}
     },
     "slideshow_gW9EVE": {
