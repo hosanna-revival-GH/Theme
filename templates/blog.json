@@ -119,17 +119,26 @@
     "rich_text_AfNp9k": {
       "type": "rich-text",
       "blocks": {
+        "text_pyad3x": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><em>Currently Open</em></p>",
+            "align_text_block": "inherit",
+            "block_bottom_space": 30
+          }
+        },
         "heading_9yawBK": {
           "type": "heading",
           "settings": {
-            "title": "Permanent Shipping Staff"
+            "title": "Business Operations Intern (Summer 2027)"
           }
         },
         "text_zrRnXp": {
           "type": "text",
           "settings": {
             "enlarge_text": false,
-            "text": "<p>Hosanna Revival is looking to grow our Shipping Team! As a member of our Shipping Team, you will be part of the final piece of the puzzle in Hosanna Revival’s Operation. Our marketing and design teams work hard to produce our products and market them to our customers, but the process isn’t complete until the Bible, journal, planner, or devotional is packed up and shipped off. That’s the beauty of this role: no product gets to our customers without passing through your hands.</p>",
+            "text": "<p>Hosanna Revival is looking for a systems-minded operations intern to explore the inner workings of a fast-growing product company. You'll spend time within our operations department, gaining hands-on experience in ecommerce systems, AI & automation, sales & account management, procurement, analytics, supply chain, and more. This internship is designed for discovery. You'll leave with broad, real-world knowledge of how a business runs behind the scenes, and a clearer picture of where your gifts fit.</p>",
             "align_text_block": "inherit",
             "block_bottom_space": 30
           }
@@ -137,12 +146,13 @@
         "button_YqRcmP": {
           "type": "button",
           "settings": {
-            "link": "shopify://blogs/careers/shipping-staff",
-            "link_text": "Apply"
+            "link": "",
+            "link_text": "More Info"
           }
         }
       },
       "block_order": [
+        "text_pyad3x",
         "heading_9yawBK",
         "text_zrRnXp",
         "button_YqRcmP"
@@ -166,6 +176,7 @@
       "blocks": {
         "text_RQBedd": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "enlarge_text": false,
             "text": "<p><em>Currently Open</em></p>",
@@ -202,6 +213,7 @@
         "text_he4JeW",
         "button_jnhMyw"
       ],
+      "disabled": true,
       "name": "t:sections.rich-text.presets.rich_text.name",
       "settings": {
         "align_text": "center",
@@ -246,8 +258,8 @@
         "button_FXG9mH": {
           "type": "button",
           "settings": {
-            "link": "shopify://blogs/careers/warehouse-staff",
-            "link_text": "Apply"
+            "link": "shopify://blogs/careers/warehouse-associate",
+            "link_text": "More Info"
           }
         }
       },
