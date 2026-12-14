@@ -9,6 +9,30 @@
  */
 {
   "sections": {
+    "17972675408c5e84a1": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_ac729cd_bnyVpj": {
+          "type": "ai_gen_block_ac729cd",
+          "settings": {
+            "message": "Last day to order with Standard Shipping for Christmas delivery!",
+            "font": "garamond_n4",
+            "font_size": 18,
+            "text_color": "#F8F1EA",
+            "background_color": "#2D4834",
+            "duration": 60,
+            "gap": 92,
+            "vertical_padding": 16,
+            "desktop_width_percent": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_ac729cd_bnyVpj"
+      ],
+      "settings": {}
+    },
     "slideshow_gW9EVE": {
       "type": "slideshow",
       "blocks": {
@@ -706,33 +730,10 @@
       ],
       "disabled": true,
       "settings": {}
-    },
-    "17972675408c5e84a1": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_ac729cd_bnyVpj": {
-          "type": "ai_gen_block_ac729cd",
-          "settings": {
-            "message": "Last day to order with Standard Shipping for Christmas delivery!",
-            "font": "garamond_n4",
-            "font_size": 18,
-            "text_color": "#F8F1EA",
-            "background_color": "#2D4834",
-            "duration": 50,
-            "gap": 76,
-            "vertical_padding": 16,
-            "desktop_width_percent": 100
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_ac729cd_bnyVpj"
-      ],
-      "settings": {}
     }
   },
   "order": [
+    "17972675408c5e84a1",
     "slideshow_gW9EVE",
     "promo_grid_EMhhYk",
     "hero_video_rQfQcN",
@@ -752,7 +753,6 @@
     "promo_grid_pwwBNx",
     "slideshow_gG4Qiw",
     "slideshow_LAdPKf",
-    "179501650963c3bb48",
-    "17972675408c5e84a1"
+    "179501650963c3bb48"
   ]
 }
