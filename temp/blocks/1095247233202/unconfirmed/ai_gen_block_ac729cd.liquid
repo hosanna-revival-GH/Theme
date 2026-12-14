@@ -1,6 +1,85 @@
+{% doc %}
+  @prompt
+    scrolling text that has font capability and i can change the color
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-marquee-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    overflow: hidden;
+    background: {{ block.settings.background_color }};
+    color: {{ block.settings.text_color }};
+    padding: {{ block.settings.vertical_padding }}px 0;
+  }
+
+  .ai-marquee-{{ ai_gen_id }}__track {
+    display: flex;
+    width: max-content;
+    animation: ai-marquee-scroll-{{ ai_gen_id }} {{ block.settings.duration }}s linear infinite;
+    will-change: transform;
+  }
+
+  .ai-marquee-{{ ai_gen_id }}__group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: {{ block.settings.gap }}px;
+    padding-right: {{ block.settings.gap }}px;
+    white-space: nowrap;
+  }
+
+  .ai-marquee-{{ ai_gen_id }}__text {
+    margin: 0;
+    font-family: {{ block.settings.font.family }}, {{ block.settings.font.fallback_families }};
+    font-weight: {{ block.settings.font.weight }};
+    font-style: {{ block.settings.font.style }};
+    font-size: {{ block.settings.font_size }}px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+  }
+
+  @keyframes ai-marquee-scroll-{{ ai_gen_id }} {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ai-marquee-{{ ai_gen_id }}__track { animation: none; }
+    .ai-marquee-{{ ai_gen_id }} { overflow-x: auto; }
+  }
+{% endstyle %}
+
+<div class="ai-marquee-{{ ai_gen_id }}" role="region" aria-label="{{ block.settings.message | escape }}" {{ block.shopify_attributes }}>
+  <div class="ai-marquee-{{ ai_gen_id }}__track" aria-hidden="true">
+    {% for copy in (1..2) %}
+      <div class="ai-marquee-{{ ai_gen_id }}__group">
+        {% for item in (1..4) %}
+          <span class="ai-marquee-{{ ai_gen_id }}__text">{{ block.settings.message | escape }}</span>
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Scrolling text",
+  "settings": [
+    { "type": "text", "id": "message", "label": "Text", "default": "A little reminder to shop with purpose" },
+    { "type": "font_picker", "id": "font", "label": "Font", "default": "libre_baskerville_n4" },
+    { "type": "range", "id": "font_size", "label": "Text size", "min": 14, "max": 60, "step": 2, "unit": "px", "default": 24 },
+    { "type": "color", "id": "text_color", "label": "Text color", "default": "#2D4834" },
+    { "type": "color", "id": "background_color", "label": "Background", "default": "#F8F1EA" },
+    { "type": "range", "id": "duration", "label": "Scroll duration", "min": 10, "max": 60, "step": 5, "unit": "s", "default": 30 },
+    { "type": "range", "id": "gap", "label": "Space between messages", "min": 16, "max": 100, "step": 4, "unit": "px", "default": 48 },
+    { "type": "range", "id": "vertical_padding", "label": "Vertical padding", "min": 8, "max": 40, "step": 4, "unit": "px", "default": 16 },
+    { "type": "range", "id": "desktop_width_percent", "label": "Desktop width", "min": 50, "max": 100, "step": 5, "unit": "%", "default": 100 }
+  ],
+  "presets": [{ "name": "Scrolling text" }],
+  "tag": null,
+  "class": "scrolling-text-block"
+}
 {% endschema %}
