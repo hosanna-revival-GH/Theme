@@ -47,9 +47,9 @@
         "announcement_Tgqpzh": {
           "type": "announcement",
           "settings": {
-            "text": "10% off sitewide",
-            "link_text": "for any last minute intentional gifts",
-            "link": "shopify://collections/best-sellers"
+            "text": "Need a last minute gift?",
+            "link_text": "Choose a Hosanna Revival Gift Card for the one you love",
+            "link": "https://hosannarevival.com/products/gift-card?variant=20964033462331"
           }
         },
         "announcement_k47GUq": {
