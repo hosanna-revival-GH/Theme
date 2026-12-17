@@ -318,6 +318,7 @@
       "block_order": [
         "image_AXTDqX"
       ],
+      "disabled": true,
       "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
       "settings": {
         "section_height": "natural",
@@ -738,7 +739,6 @@
     "slideshow_gW9EVE",
     "promo_grid_EMhhYk",
     "hero_video_rQfQcN",
-    "1794932667ad25784a",
     "17949330183f3339c8",
     "slideshow_rVxgdf",
     "promo_grid_BftCNi",
@@ -746,6 +746,7 @@
     "slideshow_X4MRpa",
     "slideshow_JzgDYA",
     "featured_collection_AbN8iP",
+    "1794932667ad25784a",
     "featured_collection_fq4ak3",
     "promo_grid_UydWcM",
     "slideshow_GcPDX3",
