@@ -55,8 +55,8 @@
         "announcement_k47GUq": {
           "type": "announcement",
           "settings": {
-            "text": "Order by December 20th with Express Shipping",
-            "link_text": "to receive in time for Christmas",
+            "text": "All orders placed after December 22 will process in the new year",
+            "link_text": "Merry Christmas",
             "link": "shopify://collections/best-sellers"
           }
         },
