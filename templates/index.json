@@ -78,7 +78,7 @@
         "image_CCyyzW": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Christmas_proccessing_Artboard_22_copy_20.png",
+            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_25_aef1063a-04c0-4ed8-9f39-225318815e64.png",
             "link": "shopify://collections/best-sellers",
             "width": "50"
           }
@@ -86,7 +86,7 @@
         "image_c4egAk": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_21.png",
+            "image": "shopify://shop_images/Christmas-proccessing.png",
             "link": "shopify://collections/beautiful-bibles",
             "width": "50"
           }
@@ -102,7 +102,7 @@
         "image_ByXVa3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_25.png",
+            "image": "shopify://shop_images/Post_warehouse_sale_2_Artboard_22_copy_24.png",
             "link": "shopify://collections/best-sellers",
             "width": "50"
           }
@@ -160,41 +160,6 @@
         "section_height": "450px",
         "mobile_height": "auto"
       }
-    },
-    "1794932667ad25784a": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_8b1f9a0_YfYyYq": {
-          "type": "ai_gen_block_8b1f9a0",
-          "settings": {
-            "desktop_width_percent": 100,
-            "image_1": "shopify://shop_images/BFCM_Begins_Homepage-04_4dd62e35-f453-4723-b636-f4f3baa5529d.png",
-            "title_1": "",
-            "link_1": "shopify://collections/beautiful-bibles",
-            "image_2": "shopify://shop_images/BFCM_Begins_Homepage-06_296c44ee-f58b-4816-8e4d-b9ac3826dbcc.png",
-            "title_2": "",
-            "link_2": "shopify://collections/one-thing-i-ask",
-            "image_3": "shopify://shop_images/BFCM_Begins_Homepage-05_af7edeb4-d359-40a9-b28c-32daebac4c59.png",
-            "title_3": "",
-            "link_3": "shopify://collections/notebooks",
-            "image_4": "shopify://shop_images/BFCM_Begins_Homepage-09.png",
-            "title_4": "",
-            "link_4": "shopify://collections/devotionals",
-            "link_label": "",
-            "gap": 0,
-            "title_size": 16,
-            "tile_background": "#2d4834",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_8b1f9a0_YfYyYq"
-      ],
-      "settings": {}
     },
     "17949330183f3339c8": {
       "type": "_blocks",
@@ -422,6 +387,41 @@
         "view_all": true,
         "divider": false
       }
+    },
+    "1794932667ad25784a": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_8b1f9a0_YfYyYq": {
+          "type": "ai_gen_block_8b1f9a0",
+          "settings": {
+            "desktop_width_percent": 100,
+            "image_1": "shopify://shop_images/BFCM_Begins_Homepage-04_4dd62e35-f453-4723-b636-f4f3baa5529d.png",
+            "title_1": "",
+            "link_1": "shopify://collections/beautiful-bibles",
+            "image_2": "shopify://shop_images/BFCM_Begins_Homepage-06_296c44ee-f58b-4816-8e4d-b9ac3826dbcc.png",
+            "title_2": "",
+            "link_2": "shopify://collections/one-thing-i-ask",
+            "image_3": "shopify://shop_images/BFCM_Begins_Homepage-05_af7edeb4-d359-40a9-b28c-32daebac4c59.png",
+            "title_3": "",
+            "link_3": "shopify://collections/notebooks",
+            "image_4": "shopify://shop_images/BFCM_Begins_Homepage-09.png",
+            "title_4": "",
+            "link_4": "shopify://collections/devotionals",
+            "link_label": "",
+            "gap": 0,
+            "title_size": 16,
+            "tile_background": "#2d4834",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_8b1f9a0_YfYyYq"
+      ],
+      "settings": {}
     },
     "featured_collection_fq4ak3": {
       "type": "featured-collection",
