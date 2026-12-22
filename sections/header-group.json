@@ -44,20 +44,20 @@
     "announcement": {
       "type": "announcement",
       "blocks": {
-        "announcement_Tgqpzh": {
-          "type": "announcement",
-          "settings": {
-            "text": "Need a last minute gift?",
-            "link_text": "Choose a Hosanna Revival Gift Card for the one you love",
-            "link": "https://hosannarevival.com/products/gift-card?variant=20964033462331"
-          }
-        },
         "announcement_k47GUq": {
           "type": "announcement",
           "settings": {
             "text": "All orders placed after December 22 will process in the new year",
             "link_text": "Merry Christmas",
             "link": "shopify://collections/best-sellers"
+          }
+        },
+        "announcement_Tgqpzh": {
+          "type": "announcement",
+          "settings": {
+            "text": "Need a last minute gift?",
+            "link_text": "Choose a Hosanna Revival Gift Card for the one you love",
+            "link": "https://hosannarevival.com/products/gift-card?variant=20964033462331"
           }
         },
         "announcement_FNqfy6": {
@@ -78,8 +78,8 @@
         }
       },
       "block_order": [
-        "announcement_Tgqpzh",
         "announcement_k47GUq",
+        "announcement_Tgqpzh",
         "announcement_FNqfy6",
         "announcement_NXQKWa"
       ],
