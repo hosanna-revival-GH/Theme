@@ -86,7 +86,7 @@
         "image_c4egAk": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Christmas-proccessing.png",
+            "image": "shopify://shop_images/Christmas-proccessing_3131b61d-31d8-4948-8d53-6b72b13a8e99.png",
             "link": "shopify://collections/beautiful-bibles",
             "width": "50"
           }
@@ -103,7 +103,7 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Post_warehouse_sale_2_Artboard_22_copy_24_067175a8-fce7-4e86-9258-7154b2c4a7da.png",
-            "link": "shopify://collections/best-sellers",
+            "link": "shopify://collections/planners",
             "width": "50"
           }
         },
