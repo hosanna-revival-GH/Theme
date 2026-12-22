@@ -19,14 +19,14 @@
             "title": "",
             "title_size": 80,
             "subheading": "",
-            "link": "shopify://products/seeing-god-in-color-by-anna-nunez",
+            "link": "shopify://pages/the-christmas-story",
             "link_text": "",
             "link_2": "",
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/sabbath-01.png",
-            "image_mobile": "shopify://shop_images/sabbath_Artboard_2_copy_16.png",
+            "image": "shopify://shop_images/sabbath-01_6114396c-4007-40a1-bce7-33fcf481631f.png",
+            "image_mobile": "shopify://shop_images/sabbath_Artboard_2_copy_16_cac066bd-f16b-48d8-887c-8f45fc35421f.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -118,6 +118,45 @@
         "space_above": false,
         "space_below": false,
         "lazyload_images": true
+      }
+    },
+    "slideshow_YNbwrF": {
+      "type": "slideshow",
+      "blocks": {
+        "image_EBgzXT": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify://collections/beautiful-bibles",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Christmas_proccessing-08.png",
+            "image_mobile": "shopify://shop_images/Christmas-proccessing_bc606b4e-e9b8-49fa-b100-f468e41ed78e.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0,
+            "disable_border_button": false
+          }
+        }
+      },
+      "block_order": [
+        "image_EBgzXT"
+      ],
+      "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true,
+        "disable_animation": false
       }
     },
     "17972675408c5e84a1": {
@@ -553,46 +592,6 @@
         "lazyload_images": true
       }
     },
-    "slideshow_YNbwrF": {
-      "type": "slideshow",
-      "blocks": {
-        "image_EBgzXT": {
-          "type": "image",
-          "settings": {
-            "top_subheading": "",
-            "title": "",
-            "title_size": 80,
-            "subheading": "",
-            "link": "shopify://collections/beautiful-bibles",
-            "link_text": "",
-            "link_2": "",
-            "link_text_2": "",
-            "color_accent": "rgba(0,0,0,0)",
-            "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/Devo_Sale-12.png",
-            "image_mobile": "shopify://shop_images/Devo_Sale_Artboard_19_copy_2.png",
-            "parallax_direction": "top",
-            "overlay_opacity": 0,
-            "disable_border_button": false
-          }
-        }
-      },
-      "block_order": [
-        "image_EBgzXT"
-      ],
-      "disabled": true,
-      "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
-      "settings": {
-        "section_height": "natural",
-        "mobile_height": "auto",
-        "parallax": false,
-        "style": "bars",
-        "autoplay": true,
-        "autoplay_speed": 5,
-        "lazyload_images": true,
-        "disable_animation": false
-      }
-    },
     "promo_grid_pwwBNx": {
       "type": "promo-grid",
       "blocks": {
@@ -737,6 +736,7 @@
     "slideshow_X4MRpa",
     "slideshow_rVxgdf",
     "promo_grid_BftCNi",
+    "slideshow_YNbwrF",
     "17972675408c5e84a1",
     "slideshow_gW9EVE",
     "promo_grid_EMhhYk",
@@ -750,7 +750,6 @@
     "promo_grid_UydWcM",
     "slideshow_GcPDX3",
     "promo_grid_MmC94X",
-    "slideshow_YNbwrF",
     "promo_grid_pwwBNx",
     "slideshow_gG4Qiw",
     "slideshow_LAdPKf",

@@ -44,6 +44,14 @@
     "announcement": {
       "type": "announcement",
       "blocks": {
+        "announcement_FNqfy6": {
+          "type": "announcement",
+          "settings": {
+            "text": " Merry Christmas",
+            "link_text": "Take a moment to reflect on the Christmas Story",
+            "link": "shopify://pages/the-christmas-story"
+          }
+        },
         "announcement_k47GUq": {
           "type": "announcement",
           "settings": {
@@ -60,14 +68,6 @@
             "link": "https://hosannarevival.com/products/gift-card?variant=20964033462331"
           }
         },
-        "announcement_FNqfy6": {
-          "type": "announcement",
-          "settings": {
-            "text": " Merry Christmas",
-            "link_text": "Take a moment to reflect on the Christmas Story",
-            "link": "shopify://pages/the-christmas-story"
-          }
-        },
         "announcement_NXQKWa": {
           "type": "announcement",
           "settings": {
@@ -78,9 +78,9 @@
         }
       },
       "block_order": [
+        "announcement_FNqfy6",
         "announcement_k47GUq",
         "announcement_Tgqpzh",
-        "announcement_FNqfy6",
         "announcement_NXQKWa"
       ],
       "settings": {
