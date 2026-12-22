@@ -63,9 +63,9 @@
         "announcement_FNqfy6": {
           "type": "announcement",
           "settings": {
-            "text": " Your home for Beautiful Bibles",
-            "link_text": " Invest in their faith this Christmas",
-            "link": "shopify://collections/beautiful-bibles"
+            "text": " Merry Christmas",
+            "link_text": "Take a moment to reflect on the Christmas Story",
+            "link": "shopify://pages/the-christmas-story"
           }
         },
         "announcement_NXQKWa": {
