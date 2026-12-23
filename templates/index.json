@@ -19,7 +19,7 @@
             "title": "",
             "title_size": 80,
             "subheading": "",
-            "link": "shopify://pages/the-christmas-story",
+            "link": "",
             "link_text": "",
             "link_2": "",
             "link_text_2": "",
@@ -63,8 +63,8 @@
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/sabbath-03.png",
-            "image_mobile": "shopify://shop_images/sabbath_Artboard_2_copy_17.png",
+            "image": "shopify://shop_images/1_web_Artboard_2_copy_8_74f5a51a-2752-4afe-8358-b7ac1c10cda2.png",
+            "image_mobile": "shopify://shop_images/1_web-20_18512b28-483c-4e68-8053-f7b964f8685b.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -84,40 +84,6 @@
         "autoplay_speed": 5,
         "lazyload_images": true,
         "disable_animation": false
-      }
-    },
-    "promo_grid_BftCNi": {
-      "type": "promo-grid",
-      "blocks": {
-        "image_9fzeMq": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/BFCM_Begins_Homepage-06_296c44ee-f58b-4816-8e4d-b9ac3826dbcc.png",
-            "link": "shopify://collections/one-thing-i-ask",
-            "width": "25"
-          }
-        },
-        "image_LnQkm9": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/BFCM_Begins_Homepage-09.png",
-            "link": "shopify://collections/devotionals",
-            "width": "25"
-          }
-        }
-      },
-      "block_order": [
-        "image_9fzeMq",
-        "image_LnQkm9"
-      ],
-      "disabled": true,
-      "name": "t:sections.promo-grid.presets.promotional_grid.name",
-      "settings": {
-        "full_width": true,
-        "gutter_size": 0,
-        "space_above": false,
-        "space_below": false,
-        "lazyload_images": true
       }
     },
     "slideshow_YNbwrF": {
@@ -147,6 +113,7 @@
       "block_order": [
         "image_EBgzXT"
       ],
+      "disabled": true,
       "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
       "settings": {
         "section_height": "natural",
@@ -159,76 +126,13 @@
         "disable_animation": false
       }
     },
-    "17972675408c5e84a1": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_ac729cd_bnyVpj": {
-          "type": "ai_gen_block_ac729cd",
-          "settings": {
-            "message": "Last day to order with Standard Shipping for Christmas delivery!",
-            "font": "garamond_n4",
-            "font_size": 18,
-            "text_color": "#f8f1ea",
-            "background_color": "#2d4834",
-            "duration": 60,
-            "gap": 92,
-            "vertical_padding": 16,
-            "desktop_width_percent": 100
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_ac729cd_bnyVpj"
-      ],
-      "disabled": true,
-      "settings": {}
-    },
-    "slideshow_gW9EVE": {
-      "type": "slideshow",
-      "blocks": {
-        "image_nrxtXn": {
-          "type": "image",
-          "settings": {
-            "top_subheading": "",
-            "title": "",
-            "title_size": 80,
-            "subheading": "",
-            "link": "shopify://pages/hosanna-revival-christmas-gifts",
-            "link_text": "",
-            "link_2": "",
-            "link_text_2": "",
-            "color_accent": "rgba(0,0,0,0)",
-            "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/Post_warehouse_sale-02.png",
-            "image_mobile": "shopify://shop_images/Post_warehouse_sale_Artboard_2_copy_15.png",
-            "parallax_direction": "top",
-            "overlay_opacity": 0,
-            "disable_border_button": false
-          }
-        }
-      },
-      "block_order": [
-        "image_nrxtXn"
-      ],
-      "settings": {
-        "section_height": "natural",
-        "mobile_height": "auto",
-        "parallax": false,
-        "style": "bars",
-        "autoplay": false,
-        "autoplay_speed": 5,
-        "lazyload_images": false,
-        "disable_animation": false
-      }
-    },
     "promo_grid_EMhhYk": {
       "type": "promo-grid",
       "blocks": {
         "image_CCyyzW": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Post_warehouse_sale_Artboard_22_copy_25_aef1063a-04c0-4ed8-9f39-225318815e64.png",
+            "image": "shopify://shop_images/1_web_Artboard_2_copy_30_ca47d6f1-beea-4bf7-8450-99d6ce9c2bf7.png",
             "link": "shopify://collections/best-sellers",
             "width": "50"
           }
@@ -236,55 +140,16 @@
         "image_c4egAk": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Christmas-proccessing_3131b61d-31d8-4948-8d53-6b72b13a8e99.png",
-            "link": "shopify://collections/beautiful-bibles",
-            "width": "50"
-          }
-        },
-        "image_rfCbAU": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Christmas_proccessing_Artboard_22_copy_24.png",
+            "image": "shopify://shop_images/1_web_Artboard_2_copy_40_8d2c86b0-8d50-4f1c-a486-b6c8c803f12d.png",
             "link": "shopify://collections/planners",
-            "width": "50"
-          }
-        },
-        "image_ByXVa3": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Post_warehouse_sale_2_Artboard_22_copy_24_067175a8-fce7-4e86-9258-7154b2c4a7da.png",
-            "link": "shopify://collections/planners",
-            "width": "50"
-          }
-        },
-        "image_YUtEUN": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_15.png",
-            "link": "",
-            "width": "50"
-          }
-        },
-        "image_BGCVtG": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Post_Cyber_Week_Artboard_22_copy_16_64470484-9796-474b-bbb6-d07623a8a485.png",
-            "link": "shopify://collections/devotionals",
             "width": "50"
           }
         }
       },
       "block_order": [
         "image_CCyyzW",
-        "image_c4egAk",
-        "image_rfCbAU",
-        "image_ByXVa3",
-        "image_YUtEUN",
-        "image_BGCVtG"
+        "image_c4egAk"
       ],
-      "disabled": true,
       "name": "t:sections.promo-grid.presets.promotional_grid.name",
       "settings": {
         "full_width": true,
@@ -293,45 +158,6 @@
         "space_below": false,
         "lazyload_images": true
       }
-    },
-    "hero_video_rQfQcN": {
-      "type": "hero-video",
-      "disabled": true,
-      "name": "t:sections.hero-video.presets.video_hero.name",
-      "settings": {
-        "title": "",
-        "title_size": 40,
-        "subheading": "",
-        "link_text": "",
-        "link": "",
-        "color_accent": "rgba(0,0,0,0)",
-        "text_align": "vertical-center horizontal-center",
-        "video_url": "https://cdn.shopify.com/videos/c/o/v/2147e2025658496c98acdb0ede4aa55d.mp4",
-        "overlay_opacity": 0,
-        "section_height": "450px",
-        "mobile_height": "auto"
-      }
-    },
-    "17949330183f3339c8": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_a09a133_Rz7Gbe": {
-          "type": "ai_gen_block_a09a133",
-          "settings": {
-            "video": "shopify://files/videos/014FFB86-7709-49F8-944D-61DFB2A3388E.mp4",
-            "destination": "shopify://collections/beautiful-bibles",
-            "link_label": "let every heart prepare him room",
-            "desktop_width_percent": 100,
-            "height_desktop": 350,
-            "height_mobile": 400
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_a09a133_Rz7Gbe"
-      ],
-      "settings": {}
     },
     "slideshow_8GYyKV": {
       "type": "slideshow",
@@ -343,14 +169,14 @@
             "title": "",
             "title_size": 80,
             "subheading": "",
-            "link": "shopify://pages/the-gifting-library",
+            "link": "shopify://blogs/when-blog",
             "link_text": "",
             "link_2": "",
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/BFCM_Begins_Homepage_Artboard_56_copy.png",
-            "image_mobile": "shopify://shop_images/BFCM_Begins_Homepage_Artboard_45_copy_2_e60cfc34-6474-441c-b311-ff826ba99034.png",
+            "image": "shopify://shop_images/1_web_Artboard_2_copy_9_b6128f2d-5184-478a-af51-eb37625b3420.png",
+            "image_mobile": "shopify://shop_images/1_web-10.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -360,7 +186,6 @@
       "block_order": [
         "image_AXTDqX"
       ],
-      "disabled": true,
       "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
       "settings": {
         "section_height": "natural",
@@ -433,16 +258,16 @@
           "type": "ai_gen_block_8b1f9a0",
           "settings": {
             "desktop_width_percent": 100,
-            "image_1": "shopify://shop_images/BFCM_Begins_Homepage-04_4dd62e35-f453-4723-b636-f4f3baa5529d.png",
+            "image_1": "shopify://shop_images/after_christmas_Artboard_22_copy_16.png",
             "title_1": "",
             "link_1": "shopify://collections/beautiful-bibles",
-            "image_2": "shopify://shop_images/BFCM_Begins_Homepage-06_296c44ee-f58b-4816-8e4d-b9ac3826dbcc.png",
+            "image_2": "shopify://shop_images/after_christmas_Artboard_22_copy_18.png",
             "title_2": "",
             "link_2": "shopify://collections/one-thing-i-ask",
-            "image_3": "shopify://shop_images/BFCM_Begins_Homepage-05_af7edeb4-d359-40a9-b28c-32daebac4c59.png",
+            "image_3": "shopify://shop_images/after_christmas_Artboard_22_copy_17.png",
             "title_3": "",
             "link_3": "shopify://collections/notebooks",
-            "image_4": "shopify://shop_images/BFCM_Begins_Homepage-09.png",
+            "image_4": "shopify://shop_images/after_christmas_Artboard_22_copy_20.png",
             "title_4": "",
             "link_4": "shopify://collections/devotionals",
             "link_label": "",
@@ -682,8 +507,8 @@
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/black_friday_priming_Artboard_56.png",
-            "image_mobile": "shopify://shop_images/black_friday_priming_Artboard_45_copy.png",
+            "image": "shopify://shop_images/1_web_Artboard_56-17_57ffdda6-0a80-4c8b-8ce1-762af37387d2.png",
+            "image_mobile": "shopify://shop_images/1_web_Artboard_45_copy-18_a25a9568-77f4-4cd8-950b-a65765ac31de.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -735,13 +560,8 @@
   "order": [
     "slideshow_X4MRpa",
     "slideshow_rVxgdf",
-    "promo_grid_BftCNi",
     "slideshow_YNbwrF",
-    "17972675408c5e84a1",
-    "slideshow_gW9EVE",
     "promo_grid_EMhhYk",
-    "hero_video_rQfQcN",
-    "17949330183f3339c8",
     "slideshow_8GYyKV",
     "slideshow_JzgDYA",
     "featured_collection_AbN8iP",

@@ -47,33 +47,33 @@
         "announcement_FNqfy6": {
           "type": "announcement",
           "settings": {
-            "text": " Merry Christmas",
-            "link_text": "Take a moment to reflect on the Christmas Story",
-            "link": "shopify://pages/the-christmas-story"
+            "text": " Happy New Year",
+            "link_text": "May God bless you in 2027",
+            "link": "shopify://collections/beautiful-bibles"
           }
         },
         "announcement_k47GUq": {
           "type": "announcement",
           "settings": {
-            "text": "All orders placed after December 22 will process in the new year",
-            "link_text": "Merry Christmas",
+            "text": "We’re home for the holidays",
+            "link_text": "orders placed after 12/22 will resume shipping January 4th",
             "link": "shopify://collections/best-sellers"
           }
         },
         "announcement_Tgqpzh": {
           "type": "announcement",
           "settings": {
-            "text": "Need a last minute gift?",
-            "link_text": "Choose a Hosanna Revival Gift Card for the one you love",
-            "link": "https://hosannarevival.com/products/gift-card?variant=20964033462331"
+            "text": "Plan your year with beauty and intention",
+            "link_text": "Choose a Hosanna Revival Planner",
+            "link": "shopify://collections/planners"
           }
         },
         "announcement_NXQKWa": {
           "type": "announcement",
           "settings": {
-            "text": "Prepare for the new year",
-            "link_text": "Choose your 2027 planner",
-            "link": "shopify://collections/planners"
+            "text": "Life’s Questions, Scriptures answers",
+            "link_text": "Explore our WHEN Blog",
+            "link": "shopify://blogs/when-blog"
           }
         }
       },
