@@ -35,8 +35,8 @@
             "link_text_2": "",
             "color_accent": "rgba(0,0,0,0)",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/Whats-New_e3e935e6-5485-40e4-94be-40c2c45b31fb.png",
-            "image_mobile": "shopify://shop_images/Whats-New_e3e935e6-5485-40e4-94be-40c2c45b31fb.png",
+            "image": "shopify://shop_images/1_web-08.png",
+            "image_mobile": "shopify://shop_images/1_web-08.png",
             "parallax_direction": "top",
             "overlay_opacity": 0,
             "disable_border_button": false
@@ -60,6 +60,7 @@
     },
     "single_button_qAwKEz": {
       "type": "single-button",
+      "disabled": true,
       "name": "Custom Button",
       "settings": {
         "button_text": "10% off sitewide",
@@ -76,14 +77,14 @@
       "type": "single-button",
       "name": "Custom Button",
       "settings": {
-        "button_text": "The Hosanna Revival Gift Guide",
-        "button_link": "shopify://pages/the-gifting-library",
+        "button_text": "a planner for your new year",
+        "button_link": "shopify://collections/planners",
         "button_size": "huge",
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
-        "link_color_text": "#f8f1ea"
+        "link_color_background": "#2E4835",
+        "link_color_text": "#2E4835"
       }
     },
     "single_button_3L6q9A": {
@@ -95,8 +96,8 @@
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
-        "link_color_text": "#f8f1ea"
+        "link_color_background": "#2E4835",
+        "link_color_text": "#2E4835"
       }
     },
     "single_button_GryJY9": {
@@ -108,8 +109,8 @@
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
-        "link_color_text": "#ffffff"
+        "link_color_background": "#2E4835",
+        "link_color_text": "#2E4835"
       }
     },
     "single_button_JD887j": {
@@ -149,8 +150,8 @@
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
-        "link_color_text": "#ffffff"
+        "link_color_background": "#2E4835",
+        "link_color_text": "#2E4835"
       }
     },
     "single_button_WA3rcU": {
@@ -162,8 +163,8 @@
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
-        "link_color_text": "#ffffff"
+        "link_color_background": "#2E4835",
+        "link_color_text": "#2E4835"
       }
     },
     "single_button_N8Brir": {
@@ -189,7 +190,7 @@
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
+        "link_color_background": "#2E4835",
         "link_color_text": "#ffffff"
       }
     },
@@ -202,7 +203,7 @@
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
+        "link_color_background": "#2E4835",
         "link_color_text": "#ffffff"
       }
     },
@@ -215,7 +216,7 @@
         "alignment": "center",
         "space_above": 30,
         "space_below": 20,
-        "link_color_background": "#7a1a25",
+        "link_color_background": "#2E4835",
         "link_color_text": "#ffffff"
       }
     }
