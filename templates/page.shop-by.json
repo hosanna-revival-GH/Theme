@@ -132,7 +132,7 @@
             "image": "shopify://shop_images/Shop-By-05.png",
             "image_mask": "none",
             "image_width": 650,
-            "title": "UNDER $50",
+            "title": "UNDER $60",
             "text": "",
             "button_label": "SHOP",
             "button_link": "shopify://collections/under-50"
@@ -145,7 +145,7 @@
             "image": "shopify://shop_images/Shop-By-06.png",
             "image_mask": "none",
             "image_width": 650,
-            "title": "UNDER $75",
+            "title": "UNDER $100",
             "text": "",
             "button_label": "SHOP",
             "button_link": "shopify://collections/under-75"
